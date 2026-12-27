@@ -29,6 +29,19 @@ body {
 
 li {
     list-style-type: none;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--ink);
+}
+
+li:empty {
+    display: none;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 main {
@@ -109,6 +122,31 @@ main > div:last-of-type {
 
 .information article p + p:not(:empty) {
     margin-top: 10px;
+}
+
+/* Verses card ("My fav love letters") */
+.information article:first-of-type {
+    border-left: 3px solid var(--accent);
+}
+
+.information article:first-of-type p:first-child {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.information article:first-of-type p:not(:first-child) {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.55;
+}
+
+.information article:first-of-type p:not(:first-child) + p {
+    padding-top: 10px;
+    border-top: 1px dashed var(--card-border);
 }
 
 /* Back link */
